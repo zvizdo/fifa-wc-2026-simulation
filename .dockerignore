@@ -1,0 +1,37 @@
+# Version control
+.git
+.gitignore
+.gcloudignore
+
+# Environment files and local secrets
+.env
+.env.*
+.envrc
+.streamlit/secrets.toml
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Notebooks, editor configs, and OS files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.claude/
+.agents/
+.playwright-mcp/
+.DS_Store
+
+# Logs and build artifacts
+*.log
+build/
+dist/
+*.egg-info/
