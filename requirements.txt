@@ -3,7 +3,7 @@ bs4==0.0.2
 duckdb==1.4.4
 jupyterlab==4.5.3
 numpy==2.4.2
-requests==2.32.5
+requests==2.33.0
 scikit-learn==1.8.0
 scipy==1.17.0
 plotly==6.5.2
